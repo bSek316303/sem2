@@ -1,0 +1,4 @@
+Dni dostarczenia  PLN
+7 dni             2
+4 dni             4
+2 dni             6

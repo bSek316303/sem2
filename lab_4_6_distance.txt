@@ -1,0 +1,4 @@
+Odleg³oœæ (do)    PLN
+100km             5
+500km             10
+1000km            15
